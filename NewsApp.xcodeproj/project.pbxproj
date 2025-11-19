@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9C389E922ECA933000A0DE28 /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 9C389E912ECA933000A0DE28 /* ComposableArchitecture */; };
+		9C389EB32ECA9E6A00A0DE28 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 9C389EB22ECA9E6A00A0DE28 /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9C389E5F2ECA87C800A0DE28 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9C389E922ECA933000A0DE28 /* ComposableArchitecture in Frameworks */,
+				9C389EB32ECA9E6A00A0DE28 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +85,7 @@
 				9C389E532ECA87C700A0DE28 /* NewsApp */,
 				9C389E612ECA87C800A0DE28 /* NewsAppTests */,
 				9C389E6B2ECA87C800A0DE28 /* NewsAppUITests */,
+				9C389E902ECA933000A0DE28 /* Frameworks */,
 				9C389E522ECA87C700A0DE28 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +98,13 @@
 				9C389E682ECA87C800A0DE28 /* NewsAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9C389E902ECA933000A0DE28 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +127,8 @@
 			);
 			name = NewsApp;
 			packageProductDependencies = (
+				9C389E912ECA933000A0DE28 /* ComposableArchitecture */,
+				9C389EB22ECA9E6A00A0DE28 /* Alamofire */,
 			);
 			productName = NewsApp;
 			productReference = 9C389E512ECA87C700A0DE28 /* NewsApp.app */;
@@ -195,6 +212,10 @@
 			);
 			mainGroup = 9C389E482ECA87C700A0DE28;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9C389E8F2ECA930700A0DE28 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */,
+				9C389EB12ECA9E6A00A0DE28 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9C389E522ECA87C700A0DE28 /* Products */;
 			projectDirPath = "";
@@ -578,6 +599,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9C389E8F2ECA930700A0DE28 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.23.1;
+			};
+		};
+		9C389EB12ECA9E6A00A0DE28 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9C389E912ECA933000A0DE28 /* ComposableArchitecture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9C389E8F2ECA930700A0DE28 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */;
+			productName = ComposableArchitecture;
+		};
+		9C389EB22ECA9E6A00A0DE28 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9C389EB12ECA9E6A00A0DE28 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9C389E492ECA87C700A0DE28 /* Project object */;
 }
